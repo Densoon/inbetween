@@ -1,0 +1,17 @@
+# Backend
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+uploads/
+outputs/
+*.pyc
+
+# Frontend (backup for root)
+node_modules/
+dist/
+
+# Env / IDE
+.env
+.env.local
+.idea
+.DS_Store
